@@ -1,0 +1,9 @@
+# Legal pages live in the app. These rules run before static assets and the
+# SPA fallback (Cloudflare Pages serves index.html for unknown paths).
+/terms              https://web.minical.io/legal/terms    301
+/terms/             https://web.minical.io/legal/terms    301
+/terms-of-service   https://web.minical.io/legal/terms    301
+/tos                https://web.minical.io/legal/terms    301
+/privacy            https://web.minical.io/legal/privacy  301
+/privacy/           https://web.minical.io/legal/privacy  301
+/privacy-policy     https://web.minical.io/legal/privacy  301
